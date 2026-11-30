@@ -31,4 +31,4 @@ jobs:
           NS_URL: ${{ secrets.NS_URL }}
           NS_SECRET: ${{ secrets.NS_SECRET }}
           TIMEZONE_NAME: Europe/Madrid
-        run: tconnectsync --days 1 --features BASAL BOLUS PUMP_EVENTS PROFILES CGM
+        run: tconnectsync --days 1 --features BASAL BOLUS PUMP_EVENTS PROFILES
