@@ -29,4 +29,4 @@ jobs:
           NS_URL: ${{ secrets.NS_URL }}
           NS_SECRET: ${{ secrets.NS_SECRET }}
           TIMEZONE_NAME: Europe/Madrid
-        run: tconnectsync --pretend --days 1
+        run: tconnectsync --days 1
