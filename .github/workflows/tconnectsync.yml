@@ -2,6 +2,8 @@
 name: tconnectsync
 
 on:
+  schedule:
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
