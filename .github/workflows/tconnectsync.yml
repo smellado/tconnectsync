@@ -3,7 +3,7 @@ name: tconnectsync
 
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: 0,15,30,45  *  *   *   *   root   /path/to/tconnectsync/run.sh
   
   workflow_dispatch:
 
